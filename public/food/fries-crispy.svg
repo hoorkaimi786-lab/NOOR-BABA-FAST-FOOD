@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="50%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="fry1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24"/>
+      <stop offset="50%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24"/>
+      <stop offset="50%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+    <filter id="shadow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#fbbf24" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="300" cy="180" r="200" fill="url(#glow1)"/>
+  <ellipse cx="300" cy="310" rx="65" ry="14" fill="#000" opacity="0.3"/>
+  <g filter="url(#shadow1)">
+    <path d="M262,280 L300,185 L338,280 Z" fill="url(#cone)"/>
+    <path d="M272,275 L298,190 L298,275 Z" fill="#fef3c7" opacity="0.2"/>
+    <path d="M267,260 L298,195 L333,260" stroke="#fef3c7" stroke-width="2" fill="none" opacity="0.4"/>
+    <text x="300" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="8" fill="#92400e" opacity="0.7">BROADWAY</text>
+    <rect x="270" y="145" width="8" height="52" rx="4" fill="url(#fry1)" transform="rotate(-10 274 171)"/>
+    <rect x="285" y="135" width="8" height="58" rx="4" fill="url(#fry1)" transform="rotate(-2 289 164)"/>
+    <rect x="305" y="130" width="8" height="62" rx="4" fill="url(#fry1)" transform="rotate(3 309 161)"/>
+    <rect x="318" y="138" width="8" height="55" rx="4" fill="url(#fry1)" transform="rotate(8 322 165)"/>
+    <rect x="278" y="128" width="9" height="65" rx="4.5" fill="#fbbf24" transform="rotate(-5 282 160)"/>
+    <rect x="298" y="118" width="9" height="72" rx="4.5" fill="#fbbf24" transform="rotate(0 302 154)"/>
+    <rect x="315" y="125" width="9" height="68" rx="4.5" fill="#fbbf24" transform="rotate(5 319 159)"/>
+    <rect x="300" y="122" width="3" height="28" rx="1.5" fill="#fef3c7" opacity="0.35"/>
+    <circle cx="288" cy="148" r="1" fill="#fef3c7" opacity="0.5"/>
+    <circle cx="308" cy="138" r="0.8" fill="#fef3c7" opacity="0.4"/>
+    <circle cx="318" cy="152" r="1" fill="#fef3c7" opacity="0.45"/>
+  </g>
+  <text x="300" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="26" fill="#fbbf24" letter-spacing="2">CRISPY FRENCH FRIES</text>
+  <text x="300" y="372" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#94a3b8">Golden crispy, secret seasoning</text>
+</svg>

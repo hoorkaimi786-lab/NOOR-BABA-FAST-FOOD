@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="50%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:0"/>
+    </radialGradient>
+    <linearGradient id="appetizer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7"/>
+      <stop offset="40%" style="stop-color:#fde68a"/>
+      <stop offset="100%" style="stop-color:#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="pasta" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7"/>
+      <stop offset="50%" style="stop-color:#fde68a"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+    <filter id="shadow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#fbbf24" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="300" cy="180" r="200" fill="url(#glow1)"/>
+  
+  <!-- Shadow -->
+  <ellipse cx="300" cy="300" rx="110" ry="18" fill="#000" opacity="0.3"/>
+  
+  <!-- Bowl/plate -->
+  <ellipse cx="300" cy="270" rx="110" ry="30" fill="#374151"/>
+  <ellipse cx="300" cy="265" rx="105" ry="27" fill="#4b5563"/>
+  <ellipse cx="300" cy="263" rx="98" ry="24" fill="#374151"/>
+  
+  <g filter="url(#shadow1)">
+    <!-- Pasta/noodles in bowl -->
+    <ellipse cx="300" cy="250" rx="90" ry="22" fill="url(#pasta)"/>
+    
+    <!-- Pasta strands -->
+    <path d="M240,248 Q260,240 280,248 Q300,256 320,248 Q340,240 360,248" stroke="#d97706" stroke-width="2" fill="none" opacity="0.4"/>
+    <path d="M250,255 Q270,247 290,255 Q310,263 330,255 Q350,247 370,255" stroke="#d97706" stroke-width="1.5" fill="none" opacity="0.3"/>
+    
+    <!-- Cheese on top -->
+    <ellipse cx="290" cy="245" rx="25" ry="8" fill="#fef3c7" opacity="0.6"/>
+    <ellipse cx="310" cy="248" rx="20" ry="6" fill="#fde68a" opacity="0.5"/>
+    
+    <!-- Cheese melt strings -->
+    <path d="M285,240 Q280,248 285,255" stroke="#fde68a" stroke-width="1.5" fill="none" opacity="0.5"/>
+    <path d="M315,242 Q320,250 315,258" stroke="#fde68a" stroke-width="1.5" fill="none" opacity="0.4"/>
+    
+    <!-- Chicken/meat pieces -->
+    <circle cx="270" cy="250" r="6" fill="#d97706"/>
+    <circle cx="270" cy="250" r="4" fill="#b45309"/>
+    <circle cx="320" cy="247" r="5" fill="#d97706"/>
+    <circle cx="320" cy="247" r="3.5" fill="#b45309"/>
+    
+    <!-- Herb garnish -->
+    <g transform="translate(300,242)">
+      <ellipse cx="0" cy="0" rx="3" ry="1.5" fill="#22c55e" transform="rotate(-20)"/>
+      <ellipse cx="6" cy="-1" rx="2.5" ry="1.2" fill="#16a34a" transform="rotate(15)"/>
+      <ellipse cx="-4" cy="1" rx="2.5" ry="1.2" fill="#4ade80" transform="rotate(-10)"/>
+    </g>
+    
+    <!-- Cherry tomatoes -->
+    <circle cx="255" cy="244" r="4" fill="#ef4444"/>
+    <circle cx="254" cy="243" r="1.5" fill="#fca5a5" opacity="0.5"/>
+    <circle cx="340" cy="246" r="3.5" fill="#ef4444"/>
+    <circle cx="339" cy="245" r="1.2" fill="#fca5a5" opacity="0.5"/>
+    
+    <!-- Breadsticks on side -->
+    <g transform="translate(410,240) rotate(25)">
+      <rect x="-5" y="-35" width="10" height="50" rx="5" fill="#f59e0b"/>
+      <rect x="-3" y="-30" width="3" height="25" rx="1.5" fill="#fef3c7" opacity="0.3"/>
+      <rect x="8" y="-30" width="10" height="45" rx="5" fill="#d97706"/>
+      <rect x="10" y="-25" width="3" height="20" rx="1.5" fill="#fef3c7" opacity="0.25"/>
+    </g>
+  </g>
+  
+  <!-- Steam -->
+  <g opacity="0.25">
+    <path d="M280,200 Q275,175 280,150 Q285,125 280,100" stroke="#fde68a" stroke-width="2" fill="none">
+      <animate attributeName="d" values="M280,200 Q275,175 280,150 Q285,125 280,100;M280,200 Q285,175 280,150 Q275,125 280,100;M280,200 Q275,175 280,150 Q285,125 280,100" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.05;0.25" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M315,195 Q310,170 315,145 Q320,120 315,95" stroke="#fde68a" stroke-width="1.5" fill="none">
+      <animate attributeName="d" values="M315,195 Q310,170 315,145 Q320,120 315,95;M315,195 Q320,170 315,145 Q310,120 315,95;M315,195 Q310,170 315,145 Q320,120 315,95" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.03;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Text -->
+  <text x="300" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="28" fill="#fbbf24" letter-spacing="3">APPETIZER</text>
+  <text x="300" y="373" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#94a3b8" letter-spacing="1">Pasta • Lasagna • Bread • Doner</text>
+  
+  <circle cx="195" cy="130" r="2" fill="#fbbf24" opacity="0.5">
+    <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="415" cy="140" r="1.5" fill="#fde68a" opacity="0.4">
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="2.8s" repeatCount="indefinite" begin="0.5s"/>
+  </circle>
+</svg>

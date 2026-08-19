@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ecfccb"/>
+      <stop offset="100%" style="stop-color:#d9f99d"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <text x="300" y="180" text-anchor="middle" font-size="120">🥤</text>
+  <text x="300" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="28" fill="#3f6212">Fresh Lime Soda</text>
+  <text x="300" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#65a30d">Refreshing with a hint of mint</text>
+</svg>
